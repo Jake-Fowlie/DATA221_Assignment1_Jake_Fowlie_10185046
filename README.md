@@ -1,6 +1,6 @@
 # Data221 Assignment 1
 
-Repository for Assignment 1, due Jan 30, 2026. Contains solutions to all 9 questions in separate Python files. All code runs without errors.
+Repository for Assignment 1. Contains solutions to all 9 questions in separate Python files. All code runs without errors.
 
 ## Files
 
